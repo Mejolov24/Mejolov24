@@ -6,7 +6,7 @@ Open-source developer.<br>I like building lightweight, decoupled, and efficient 
 
 # Repos I'm proud of
 [![CardStudio](https://github-readme-stats.vercel.app/api/pin/?username=Mejolov24&repo=CardStudio)](https://github.com/Mejolov24/CardStudio)
-[![SynthCore](https://github-readme-stats.vercel.app/api/pin/?username=Mejolov24&repo=SynthCore)](https://github.com/Mejolov24/SynthCore)
+[![SynthCore](https://github-readme-stats.vercel.app/api/pin/?username=Mejolov24&repo=SynthCore-PCM)](https://github.com/Mejolov24/SynthCore-PCM)
 [![SQType](https://github-readme-stats.vercel.app/api/pin/?username=Mejolov24&repo=SQType)](https://github.com/Mejolov24/SQType)
 [![ESP32CompositeVideoPlus](https://github-readme-stats.vercel.app/api/pin/?username=Mejolov24&repo=ESP32CompositeVideoPlus)](https://github.com/Mejolov24/ESP32CompositeVideoPlus)
 
